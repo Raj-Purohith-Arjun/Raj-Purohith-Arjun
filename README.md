@@ -17,7 +17,7 @@ Austin, TX (open to relocation) · Open to full-time software engineering and AI
 <table><tr><td>
 <a href="https://raj-purohith-arjun.github.io/portfolio/askback/"><img src="assets/cards/askback.png" width="818" alt="askback: Your agent tests say pass. Did they actually check?"></a><br>
 <b>askback</b><br>
-Fails the build when a chat agent breaks.<br>
+Tests chat agents over many turns and catches failures before release.<br>
 <a href="https://raj-purohith-arjun.github.io/portfolio/askback/">Website</a> · <a href="https://github.com/Raj-Purohith-Arjun/askback">Code</a>
 </td></tr></table>
 
