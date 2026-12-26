@@ -59,7 +59,7 @@ Checks each step and stops when one fails.<br>
 
 ## Contribute
 
-Want to help? askback is the best place to start: see its [open issues](https://github.com/Raj-Purohith-Arjun/askback/issues) and [contributing guide](https://github.com/Raj-Purohith-Arjun/askback/blob/main/CONTRIBUTING.md).
+Want to help? askback is the best place to start: see its [open issues](https://github.com/Raj-Purohith-Arjun/askback/labels/good%20first%20issue) and [contributing guide](https://github.com/Raj-Purohith-Arjun/askback/blob/main/CONTRIBUTING.md).
 
 #### Background
 
