@@ -1,10 +1,10 @@
 <p>
-<a href="https://raj-purohith-arjun.github.io/portfolio/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/banner-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Raj Purohith Arjun, AI Systems &amp; Full-Stack Engineer. A dock holds the logos of five projects: askback, SPOOL, Agent Control Plane, Abuse Detection and Agentic Workflow Automation."></picture></a>
+<a href="https://raj-purohith-arjun.github.io/portfolio/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/banner-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Raj Purohith Arjun, Software &amp; AI Engineer. Machine Learning, Data Science, Full-Stack, Agentic AI. A dock holds the logos of five projects: askback, SPOOL, Agent Control Plane, Abuse Detection and Agentic Workflow Automation."></picture></a>
 </p>
 
-I build tools that test, run and monitor AI agents. My background is in software engineering and machine learning, with a master's in data science.
+I build AI products end to end, from data and models to agents and the apps around them. My background is in software engineering and machine learning, with a master's in data science.
 
-Austin, TX (open to relocation) · Open to full-time software engineering and AI roles
+Austin, TX (open to relocation) · Open to full-time software, AI, machine learning and data science roles.
 
 <p>
 <a href="https://raj-purohith-arjun.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/portfolio-dark.svg"><img src="assets/buttons/portfolio-light.svg" width="92" alt="Portfolio"></picture></a>
@@ -54,8 +54,25 @@ Checks each step and stops when one fails.<br>
 ## Tools
 
 <p>
-<a href="https://raj-purohith-arjun.github.io/portfolio/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tools-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="100%" alt="Python, TypeScript, React, FastAPI, Redis, Docker, GitHub Actions, OpenTelemetry, pytest and scikit-learn"></picture></a>
+<b>Agentic AI</b><br>
+<a href="https://raj-purohith-arjun.github.io/portfolio/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-agentic-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tools-agentic-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tools-agentic-dark.svg"><img src="assets/tools-agentic-light.svg" width="100%" alt="Agentic AI: OpenAI, Claude, LangGraph, LangChain, OpenTelemetry and pytest"></picture></a>
 </p>
+
+<p>
+<b>Machine Learning</b><br>
+<a href="https://raj-purohith-arjun.github.io/portfolio/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-ml-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tools-ml-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tools-ml-dark.svg"><img src="assets/tools-ml-light.svg" width="100%" alt="Machine Learning: scikit-learn, PyTorch, TensorFlow, XGBoost, Hugging Face, OpenCV and MLflow"></picture></a>
+</p>
+
+<p>
+<b>Data Science</b><br>
+<a href="https://raj-purohith-arjun.github.io/portfolio/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-data-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tools-data-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tools-data-dark.svg"><img src="assets/tools-data-light.svg" width="100%" alt="Data Science: Python, pandas, NumPy, NetworkX, Jupyter and Plotly"></picture></a>
+</p>
+
+<p>
+<b>Full-Stack</b><br>
+<a href="https://raj-purohith-arjun.github.io/portfolio/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tools-fullstack-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/tools-fullstack-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tools-fullstack-dark.svg"><img src="assets/tools-fullstack-light.svg" width="100%" alt="Full-Stack: TypeScript, React, Next.js, FastAPI, Redis, Docker and GitHub Actions"></picture></a>
+</p>
+
 
 ## Contribute
 
